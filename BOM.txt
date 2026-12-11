@@ -28,3 +28,9 @@ U1	74AHCT125	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	1
 U2	LM2596T-5	NeuroACT:TO-220-5_Vertical	1
 U3	74HC7014	Package_SO:SOIC-14_3.9x8.7mm_P1.27mm	1
 U4,U5,U6,U7	TMC2209_SILENTSTEPSTICK	NeuroACT:MODULE_TMC2209_SILENTSTEPSTICK	4
+
+Notes (not in the schematic; order separately)
+RZ1 socket	1x20 female header, 2.54 mm pitch, through-hole (2 pcs)	soldered into the RZ1 footprint holes (Module:RaspberryPi_Pico_Common_THT), module plugs in	2
+RZ1	Waveshare RP2350 CAN board (or Raspberry Pi Pico), male header pins soldered on	the module itself	1
+Note: the socketed module is removed and refitted with the board powered off. 5V_main feeds the Pico through D3 (SS14), so flashing over the Pico USB-C with the board powered is safe.
+Note: U1 buy part is 74AHCT125S14-13 (SOIC-14); the schematic value reads 74AHCT125.
