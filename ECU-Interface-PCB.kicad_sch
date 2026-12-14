@@ -7985,7 +7985,7 @@
 		)
 		(uuid "73e198ef-2a3d-405d-8f01-762dcb5ae3ea")
 	)
-	(text "Dout_light_A-D (3.3V GPIO) -> RN1 100R -> U1 74AHCT125 (5V) -> RN5 330R -> illumination_A-D\n-> WS2812 Din at J4/J8. RN3 10k pulldowns hold the inputs low at reset. The 74AHCT125\nlevel-shifts 3.3V to 5V (WS2812 Vih = 0.7 x 5V = 3.5V). OE pins are tied to GND (always on).\nU1E (power unit) and C17 decouple the chip; place C17 next to U1 pin 14."
+	(text "Dout_light_A-D (3.3V GPIO) -> RN1 100R -> U1 74AHCT125 (5V) -> RN5 100R -> illumination_A-D\n-> WS2812 Din at J4/J8. RN3 10k pulldowns hold the inputs low at reset. The 74AHCT125\nlevel-shifts 3.3V to 5V (WS2812 Vih = 0.7 x 5V = 3.5V). OE pins are tied to GND (always on).\nU1E (power unit) and C17 decouple the chip; place C17 next to U1 pin 14."
 		(exclude_from_sim no)
 		(at 299.974 71.374 0)
 		(effects
@@ -8040,7 +8040,7 @@
 		)
 		(uuid "a9e08b9e-6f18-48f2-b989-eee47be2182e")
 	)
-	(text "Left: WS2812 data drive (74AHCT125 level-shift buffers, 330R series). Right: speaker/piezo MOSFET drivers."
+	(text "Left: WS2812 data drive (74AHCT125 level-shift buffers, 100R series). Right: speaker/piezo MOSFET drivers."
 		(exclude_from_sim no)
 		(at 138.176 19.304 0)
 		(effects
@@ -8507,6 +8507,10 @@
 	(no_connect
 		(at 76.2 67.31)
 		(uuid "6838f9cc-d3de-4700-9def-8cdaa56492fc")
+	)
+	(no_connect
+		(at 76.2 72.39)
+		(uuid "6b1976da-fe0c-4c07-9882-5eaf6ef77e85")
 	)
 	(no_connect
 		(at 233.68 180.34)
@@ -10020,6 +10024,16 @@
 		)
 		(uuid "2e3a7fdd-f2cd-4897-bf5e-1dae249f84a1")
 	)
+	(label "SMA_con5"
+		(at 76.2 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e7a13c7-c356-4bde-9714-2ba629720203")
+	)
 	(label "MS1"
 		(at 157.48 170.18 180)
 		(effects
@@ -10029,6 +10043,16 @@
 			(justify right bottom)
 		)
 		(uuid "2e8a9ce9-57e9-4f49-9675-0ddbe9e55751")
+	)
+	(label "mot_step_C"
+		(at 30.48 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3042ac8d-1d09-4365-ab5b-15a61eae09c0")
 	)
 	(label "illumination_B"
 		(at 107.95 156.21 180)
@@ -10089,6 +10113,16 @@
 			(justify right bottom)
 		)
 		(uuid "3aa5e09c-9dda-4a09-ad3a-5ba789eed285")
+	)
+	(label "mot_step_D"
+		(at 30.48 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3d934d59-5cb5-4fd9-b87b-3c56e780ca59")
 	)
 	(label "mot_step_D"
 		(at 233.68 220.98 180)
@@ -10179,6 +10213,26 @@
 			(justify right bottom)
 		)
 		(uuid "4abf1c99-4a51-41f4-ae75-75c4465aa3a7")
+	)
+	(label "SMA_con6"
+		(at 76.2 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4dc242b0-5577-43b9-a173-3b911c108900")
+	)
+	(label "SMA_con1"
+		(at 76.2 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51232452-ff77-476b-889a-eed5077ee488")
 	)
 	(label "MS1"
 		(at 200.66 124.46 270)
@@ -10300,6 +10354,16 @@
 		)
 		(uuid "6a37e6c0-8003-429c-86c7-f189bae00407")
 	)
+	(label "mot_step_B"
+		(at 30.48 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6b735c86-8ad6-4989-a188-ef9c06b69dd8")
+	)
 	(label "MS2"
 		(at 157.48 172.72 180)
 		(effects
@@ -10400,6 +10464,16 @@
 		)
 		(uuid "820b7099-7179-4e07-b68b-b3357b2a506b")
 	)
+	(label "SMA_con2"
+		(at 76.2 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "830ea35f-fcee-492f-a68a-705488059686")
+	)
 	(label "sound_D"
 		(at 285.75 67.31 180)
 		(effects
@@ -10439,6 +10513,16 @@
 			(justify right bottom)
 		)
 		(uuid "8f0aa57a-3309-4cef-8f7b-9d7212a3d86e")
+	)
+	(label "SMA_con3"
+		(at 76.2 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "903cdea1-90ef-4117-83a5-113fff958165")
 	)
 	(label "Enable"
 		(at 156.21 215.9 180)
@@ -10589,6 +10673,26 @@
 			(justify right bottom)
 		)
 		(uuid "b8453975-3466-4a46-9f98-75e7d3811585")
+	)
+	(label "SMA_con4"
+		(at 76.2 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8ee2d59-9def-4ae5-86ce-38c27bea7be9")
+	)
+	(label "mot_step_A"
+		(at 30.48 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc241ae6-06e4-4932-822c-530c27ba9865")
 	)
 	(label "Direction"
 		(at 157.48 223.52 180)
@@ -17356,7 +17460,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 213.36 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19438,7 +19542,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 173.99 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22193,7 +22297,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 173.99 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26509,7 +26613,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 213.36 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27009,110 +27113,6 @@
 			"6a3e9120-22b1-46aa-af28-95ed45728bd7" "7ec3f2fb-9af6-437e-8290-1afe160b2aaa"
 			"b9fbf298-f94f-4250-aa0e-82a3e94f5a25"
 		)
-	)
-	(label "SMA_con4"
-		(at 76.2 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b8ee2d59-9def-4ae5-86ce-38c27bea7be9")
-	)
-	(label "SMA_con5"
-		(at 76.2 64.77 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2e7a13c7-c356-4bde-9714-2ba629720203")
-	)
-	(label "SMA_con6"
-		(at 76.2 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4dc242b0-5577-43b9-a173-3b911c108900")
-	)
-	(label "SMA_con3"
-		(at 76.2 77.47 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "903cdea1-90ef-4117-83a5-113fff958165")
-	)
-	(label "SMA_con2"
-		(at 76.2 80.00999999999999 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "830ea35f-fcee-492f-a68a-705488059686")
-	)
-	(label "SMA_con1"
-		(at 76.2 82.55 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "51232452-ff77-476b-889a-eed5077ee488")
-	)
-	(label "mot_step_D"
-		(at 30.480000000000004 54.61 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3d934d59-5cb5-4fd9-b87b-3c56e780ca59")
-	)
-	(label "mot_step_C"
-		(at 30.480000000000004 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3042ac8d-1d09-4365-ab5b-15a61eae09c0")
-	)
-	(label "mot_step_B"
-		(at 30.480000000000004 59.69 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6b735c86-8ad6-4989-a188-ef9c06b69dd8")
-	)
-	(label "mot_step_A"
-		(at 30.480000000000004 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bc241ae6-06e4-4932-822c-530c27ba9865")
-	)
-	(no_connect
-		(at 76.2 72.39)
-		(uuid "6b1976da-fe0c-4c07-9882-5eaf6ef77e85")
 	)
 	(sheet_instances
 		(path "/"

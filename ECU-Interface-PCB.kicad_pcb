@@ -16660,7 +16660,7 @@
 				)
 			)
 		)
-		(property "Value" "330"
+		(property "Value" "100"
 			(at 0 3.5 90)
 			(layer "F.Fab")
 			(uuid "e0c4c220-ec39-4c35-965b-940c32ef6ad3")
